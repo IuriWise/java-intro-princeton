@@ -1,0 +1,23 @@
+
+*.class
+
+/bin/
+/out/
+/target/
+/build/
+
+.vscode/
+.idea/
+*.iml
+*.project
+*.classpath
+
+.DS_Store
+Thumbs.db
+
+*.log
+teste.txt
+data.txt
+
+# Excluir o README.md na pasta especificada pelo usuário
+ch01-elements-of-programming/1.5-input-and-output/README.md
